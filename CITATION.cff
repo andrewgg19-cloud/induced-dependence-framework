@@ -3,8 +3,8 @@ message: "If you use or reference this research program, please cite it as below
 title: "Induced Dependence Scientific Program"
 type: dataset
 authors:
-  - family-names: "García"
-    given-names: "Germán"
+  - family-names: "Germán García"
+    given-names: "Andrés"
 version: "0.1.0"
 date-released: "2026-05-13"
 abstract: >-
