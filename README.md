@@ -1,5 +1,8 @@
 # Induced Dependence Scientific Program
 
+**Autor:** Andrés Germán García  
+**Cita bibliográfica:** Germán García, A.
+
 This repository organizes the core manuscript, derived papers, simulations, and exploratory notebooks for the Induced Dependence scientific program.
 
 ## Repository Structure
@@ -65,7 +68,7 @@ If this codebase, the standalone script `diagnostico_logs.py`, or the underlying
 
 ```bibtex
 @article{garcia2026filter,
-  author    = {Garcia, German},
+  author    = {Germán García, Andrés},
   title     = {The Filter Can Also Create Correlations: Invariance, Mathematical Homology, and the Induced Dependence Framework},
   journal   = {Zenodo Open Science Repository},
   year      = {2026},
