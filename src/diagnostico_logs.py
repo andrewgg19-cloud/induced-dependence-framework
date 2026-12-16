@@ -4,7 +4,7 @@
 
 Unified Core: Pure Variance Truncation, Hard-Sieve Discontinuity, and Analytical Plots.
 
-Author: German Garcia --- Investigador Titular Independiente
+Author: Andrés Germán García --- Investigador Titular Independiente
 DOI: 10.5281/zenodo.20172257
 """
 
